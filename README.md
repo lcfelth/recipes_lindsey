@@ -1,2 +1,2 @@
-# recipes_lindsey
+Repositories for Recipes  
 CAIRIBU project 
